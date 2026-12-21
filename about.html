@@ -3,62 +3,39 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>About Hillin Hospital</title>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102e2d">
+<title>About Us | Hillin Hospital</title>
 <link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
 </head>
 <body>
 <header class="header">
-<a class="logo" href="index.html"><span class="logo-icon">H</span> Hillin <small>HOSPITAL</small></a>
-<button class="menu-toggle" aria-label="Toggle menu">☰</button>
+<a class="logo" href="index.html"><span class="logo-icon">✚</span><span>HILLIN <small>HOSPITAL</small></span></a>
+<button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
 <nav class="nav">
-<a href="index.html">Home</a>
-<a class="active" href="about.html">About</a>
-<a href="services.html">Services</a>
-<a href="contact.html">Contact</a>
-<a class="nav-button" href="contact.html#appointment">Book a visit ↗</a>
+<a href="index.html">Home</a><a class="active" href="about.html">About</a><a href="services.html">Services</a><a href="contact.html">Contact</a><a class="nav-cta" href="contact.html">Get in touch ↗</a>
 </nav>
 </header>
-
 <main>
 <section class="page-hero">
-<div class="eyebrow">02 / ABOUT HILLIN</div>
-<h1>Care should feel<br><em>like being heard.</em></h1>
-<p>We believe great healthcare starts with trust, clear communication and a team that takes time to understand you.</p>
-<div class="about-art"><div class="about-ring">✚</div></div>
+<div class="page-hero-image" style="background-image:url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1800&q=85')"></div>
+<div class="page-hero-content"><span class="eyebrow light">GET TO KNOW US</span><h1>About <em>Hillin.</em></h1><p>People first. Healthcare always.</p></div>
 </section>
-
-<section class="section split">
-<div class="eyebrow">OUR PURPOSE</div>
-<div>
-<h2>More than a place<br>to get better.</h2>
-<p class="large">Hillin Hospital is presented as a welcoming, modern healthcare destination. Our vision is to make quality care feel accessible, coordinated and personal at every stage.</p>
-<p>We value dignity, teamwork and responsible care. We aim to explain options in plain language and help every patient feel confident about their care journey.</p>
-</div>
+<section class="section split-section">
+<div class="split-image reveal"><img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&w=1100&q=85" alt="Healthcare team in a hospital"></div>
+<div class="split-copy reveal"><span class="eyebrow">WHO WE ARE</span><h2>More than healthcare. <em>A commitment to people.</em></h2><p>Hillin Hospital is dedicated to providing patient-centred healthcare in a welcoming and professional environment.</p><p>We believe every patient deserves to be treated with dignity, compassion and respect throughout their healthcare journey.</p></div>
 </section>
-
-<section class="section values">
-<div class="eyebrow">WHAT GUIDES US</div>
-<div class="value-grid">
-<article class="feature reveal"><span>01</span><h3>Compassion</h3><p>We listen with empathy and treat every person with dignity.</p></article>
-<article class="feature reveal"><span>02</span><h3>Integrity</h3><p>We communicate honestly and respect the trust patients place in us.</p></article>
-<article class="feature reveal"><span>03</span><h3>Excellence</h3><p>We keep learning and improving the way care is delivered.</p></article>
-<article class="feature reveal"><span>04</span><h3>Teamwork</h3><p>We work together to support a connected patient experience.</p></article>
-</div>
+<section class="mission-section">
+<div class="mission-card reveal"><span>01 / OUR MISSION</span><h2>Care with purpose.</h2><p>To provide quality, compassionate and patient-centred healthcare services.</p></div>
+<div class="mission-card reveal"><span>02 / OUR VISION</span><h2>A healthier future.</h2><p>To build a trusted healthcare environment that puts people and their wellbeing first.</p></div>
+<div class="mission-card reveal"><span>03 / OUR VALUES</span><h2>People matter.</h2><p>Compassion, professionalism, respect, integrity and commitment.</p></div>
 </section>
-
-<section class="cta">
-<div><div class="eyebrow">MEET YOUR NEXT STEP</div><h2>We're here to<br><em>help you move forward.</em></h2></div>
-<a class="button light" href="contact.html">Contact Hillin ↗</a>
+<section class="section split-section">
+<div class="split-copy reveal"><span class="eyebrow">OUR APPROACH</span><h2>Professional care. <em>Personal attention.</em></h2><p>We aim to make every interaction with our hospital welcoming, respectful and focused on the patient's needs.</p><a class="btn btn-dark" href="services.html">Explore our services ↗</a></div>
+<div class="split-image reveal"><img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=1100&q=85" alt="Doctor speaking with a patient"></div>
 </section>
 </main>
-
-<footer class="footer">
-<a class="logo" href="index.html"><span class="logo-icon">H</span> Hillin <small>HOSPITAL</small></a>
-<p>Care with clarity. Compassion in every detail.</p>
-<div class="footer-bottom"><span>© 2026 Hillin Hospital</span><span>Home · About · Services · Contact</span></div>
-</footer>
-<script type="module" src="main.js"></script>
+<footer class="footer"><a class="logo footer-logo" href="index.html">✚ HILLIN HOSPITAL</a><p>Compassionate healthcare. A healthier tomorrow.</p><div class="footer-links"><a href="index.html">Home</a><a href="services.html">Services</a><a href="contact.html">Contact</a></div><small>© <span id="year"></span> Hillin Hospital. All rights reserved.</small></footer>
 </body>
 </html>
