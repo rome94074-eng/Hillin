@@ -3,37 +3,59 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#102e2d">
-<title>Medical Services | Hillin Hospital</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hospital Departments | Hillin Hospital</title>
 <link rel="stylesheet" href="style.css">
 <script type="module" src="main.js"></script>
 </head>
 <body>
+<div class="loader" id="loader"><div class="loader-symbol">✚</div><p>HILLIN HOSPITAL</p><div class="loader-line"></div></div>
 <header class="header">
-<a class="logo" href="index.html"><span class="logo-icon">✚</span><span>HILLIN <small>HOSPITAL</small></span></a>
-<button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
-<nav class="nav"><a href="index.html">Home</a><a href="about.html">About</a><a class="active" href="services.html">Services</a><a href="contact.html">Contact</a><a class="nav-cta" href="contact.html">Get in touch ↗</a></nav>
+<a class="logo" href="index.html"><span class="logo-icon">✚</span><span>HILLIN<small>HOSPITAL</small></span></a>
+<button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+<nav class="nav"><a href="index.html">Home</a><a href="about.html">About</a><a class="active" href="services.html">Departments</a><a class="nav-cta" href="contact.html#booking">Book Appointment ↗</a></nav>
 </header>
 <main>
 <section class="page-hero">
 <div class="page-hero-image" style="background-image:url('https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1800&q=85')"></div>
-<div class="page-hero-content"><span class="eyebrow light">OUR HEALTHCARE SERVICES</span><h1>Care for every <em>stage of life.</em></h1><p>Explore our healthcare services and patient support.</p></div>
+<div class="page-hero-content"><span class="eyebrow light">OUR MEDICAL DEPARTMENTS</span><h1>Care for your <em>wellbeing.</em></h1><p>Explore our departments and healthcare services.</p></div>
 </section>
+
 <section class="section">
-<div class="section-heading reveal"><div><span class="eyebrow">OUR EXPERTISE</span><h2>Healthcare designed <em>around you.</em></h2></div></div>
-<div class="service-grid full-services">
-<article class="service-card reveal"><span class="service-number">01</span><div class="service-icon">✚</div><h3>General Consultation</h3><p>Medical consultations, health assessments and professional guidance.</p></article>
-<article class="service-card reveal"><span class="service-number">02</span><div class="service-icon">⌕</div><h3>Laboratory Services</h3><p>Diagnostic testing and laboratory support for patient care.</p></article>
-<article class="service-card reveal"><span class="service-number">03</span><div class="service-icon">＋</div><h3>Pharmacy Services</h3><p>Medication support and pharmaceutical services.</p></article>
-<article class="service-card reveal"><span class="service-number">04</span><div class="service-icon">♡</div><h3>Patient Care</h3><p>Supportive services focused on patient comfort and wellbeing.</p></article>
-<article class="service-card reveal"><span class="service-number">05</span><div class="service-icon">⌂</div><h3>Preventive Healthcare</h3><p>Health education and guidance to encourage healthier living.</p></article>
-<article class="service-card reveal"><span class="service-number">06</span><div class="service-icon">✧</div><h3>Specialist Support</h3><p>Healthcare support and referrals according to patient needs.</p></article>
+<div class="section-heading reveal"><div><span class="eyebrow">OUR EXPERTISE</span><h2>Discover our <em>departments.</em></h2></div></div>
+<div class="department-grid all-departments">
+
+<article class="department-card reveal">
+<img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=900&q=85" alt="General medical consultation">
+<div><span>01 / MEDICAL CARE</span><h3>General Consultation</h3><p>Medical consultations, health assessments and professional guidance.</p><a href="contact.html#booking">Request appointment ↗</a></div>
+</article>
+
+<article class="department-card reveal">
+<img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=900&q=85" alt="Dental department">
+<div><span>02 / ORAL HEALTH</span><h3>Dental Services</h3><p>Dental assessments, oral health support and dental care services.</p><a href="contact.html#booking">Request appointment ↗</a></div>
+</article>
+
+<article class="department-card reveal">
+<img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=900&q=85" alt="Laboratory equipment">
+<div><span>03 / DIAGNOSTICS</span><h3>Laboratory Services</h3><p>Laboratory testing and diagnostic support for patient care.</p><a href="contact.html#booking">Request appointment ↗</a></div>
+</article>
+
+<article class="department-card reveal">
+<img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=85" alt="Pharmaceutical healthcare">
+<div><span>04 / MEDICATION</span><h3>Pharmacy</h3><p>Pharmaceutical services and medication guidance.</p><a href="contact.html#booking">Make an enquiry ↗</a></div>
+</article>
+
+<article class="department-card reveal">
+<img src="https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?auto=format&fit=crop&w=900&q=85" alt="Maternal healthcare">
+<div><span>05 / FAMILY HEALTH</span><h3>Maternal & Child Healthcare</h3><p>Healthcare support for mothers, children and families.</p><a href="contact.html#booking">Request appointment ↗</a></div>
+</article>
+
+<article class="department-card reveal">
+<img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=900&q=85" alt="Specialist medical care">
+<div><span>06 / SPECIALIST CARE</span><h3>Specialist Services</h3><p>Specialist consultations and care according to available hospital services.</p><a href="contact.html#booking">Request appointment ↗</a></div>
+</article>
+
 </div>
-</section>
-<section class="image-banner">
-<img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1800&q=85" alt="Healthcare professionals in a clinical environment">
-<div class="image-banner-content reveal"><span class="eyebrow light">LET US HELP YOU</span><h2>Your health deserves <em>attention.</em></h2><a class="btn btn-light" href="contact.html">Contact us ↗</a></div>
 </section>
 </main>
 <footer class="footer"><a class="logo footer-logo" href="index.html">✚ HILLIN HOSPITAL</a><p>Compassionate healthcare. A healthier tomorrow.</p><div class="footer-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a></div><small>© <span id="year"></span> Hillin Hospital. All rights reserved.</small></footer>
