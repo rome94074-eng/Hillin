@@ -3,42 +3,76 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#102e2d">
-<title>Contact Us | Hillin Hospital</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Appointments & Contact | Hillin Hospital</title>
 <link rel="stylesheet" href="style.css">
 <script type="module" src="main.js"></script>
 </head>
 <body>
+<div class="loader" id="loader"><div class="loader-symbol">✚</div><p>HILLIN HOSPITAL</p><div class="loader-line"></div></div>
 <header class="header">
-<a class="logo" href="index.html"><span class="logo-icon">✚</span><span>HILLIN <small>HOSPITAL</small></span></a>
-<button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
-<nav class="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a class="active" href="contact.html">Contact</a><a class="nav-cta" href="contact.html">Get in touch ↗</a></nav>
+<a class="logo" href="index.html"><span class="logo-icon">✚</span><span>HILLIN<small>HOSPITAL</small></span></a>
+<button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+<nav class="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Departments</a><a class="active nav-cta" href="#booking">Book Appointment ↗</a></nav>
 </header>
 <main>
 <section class="page-hero">
 <div class="page-hero-image" style="background-image:url('https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1800&q=85')"></div>
-<div class="page-hero-content"><span class="eyebrow light">WE WOULD LOVE TO HEAR FROM YOU</span><h1>Let's start a <em>conversation.</em></h1><p>Reach out to our team for enquiries and general information.</p></div>
+<div class="page-hero-content"><span class="eyebrow light">WE ARE HERE FOR YOU</span><h1>Your health.<br><em>Your appointment.</em></h1><p>Request an appointment with Hillin Hospital.</p></div>
 </section>
-<section class="section contact-layout">
+
+<section class="section contact-layout" id="booking">
 <div class="contact-copy reveal">
-<span class="eyebrow">GET IN TOUCH</span><h2>We're here to <em>listen.</em></h2>
-<p>Have a question or need more information about our services? Send us a message.</p>
-<div class="contact-detail"><span>01</span><div><strong>Hospital address</strong><p>Insert verified Hillin Hospital address</p></div></div>
-<div class="contact-detail"><span>02</span><div><strong>Telephone</strong><p>Insert official hospital phone number</p></div></div>
-<div class="contact-detail"><span>03</span><div><strong>Email</strong><p>Insert official hospital email</p></div></div>
+<span class="eyebrow">ONLINE APPOINTMENTS</span>
+<h2>Let's get you <em>started.</em></h2>
+<p>Complete the appointment request form. Our hospital team can contact you to confirm availability.</p>
+<div class="contact-detail"><span>01</span><div><strong>Choose your department</strong><p>Select the service you would like to visit.</p></div></div>
+<div class="contact-detail"><span>02</span><div><strong>Select your preferred date</strong><p>Tell us when you would like to attend.</p></div></div>
+<div class="contact-detail"><span>03</span><div><strong>Await confirmation</strong><p>Your appointment is not confirmed until the hospital contacts you.</p></div></div>
 </div>
-<form class="contact-form reveal" id="contactForm">
-<h3>Send us a message.</h3>
-<label for="name">Full name</label><input id="name" name="name" type="text" placeholder="Your name" required>
-<label for="email">Email address</label><input id="email" name="email" type="email" placeholder="Your email" required>
-<label for="subject">Subject</label><input id="subject" name="subject" type="text" placeholder="How can we help?" required>
-<label for="message">Your message</label><textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
-<button class="btn btn-dark" type="submit">Prepare message ↗</button>
-<p class="form-note" id="formNote">This form prepares an email; it does not submit medical or patient information.</p>
+
+<form class="contact-form booking-form reveal" id="bookingForm">
+<span class="eyebrow">HILLIN HOSPITAL</span>
+<h3>Request an appointment</h3>
+
+<label for="patientName">Full name</label>
+<input id="patientName" name="patientName" type="text" placeholder="Enter your full name" autocomplete="name" required>
+
+<label for="patientPhone">Phone number</label>
+<input id="patientPhone" name="patientPhone" type="tel" placeholder="+254 7XX XXX XXX" autocomplete="tel" required>
+
+<label for="patientEmail">Email address</label>
+<input id="patientEmail" name="patientEmail" type="email" placeholder="Your email address" autocomplete="email" required>
+
+<label for="department">Select department</label>
+<select id="department" name="department" required>
+<option value="">Choose a department</option>
+<option>General Consultation</option>
+<option>Dental Services</option>
+<option>Laboratory Services</option>
+<option>Pharmacy</option>
+<option>Maternal & Child Healthcare</option>
+<option>Specialist Services</option>
+</select>
+
+<label for="appointmentDate">Preferred appointment date</label>
+<input id="appointmentDate" name="appointmentDate" type="date" required>
+
+<label for="appointmentTime">Preferred time</label>
+<select id="appointmentTime" name="appointmentTime" required>
+<option value="">Choose preferred time</option>
+<option>Morning</option>
+<option>Afternoon</option>
+</select>
+
+<label for="appointmentNote">Additional information (optional)</label>
+<textarea id="appointmentNote" name="appointmentNote" rows="3" maxlength="300" placeholder="General appointment information only. Do not enter medical records or sensitive health details."></textarea>
+
+<button type="submit" class="btn btn-dark">Submit appointment request ↗</button>
+<p class="form-note" id="bookingMessage" aria-live="polite">Submitting a request does not guarantee an appointment. Hospital confirmation is required.</p>
 </form>
 </section>
 </main>
-<footer class="footer"><a class="logo footer-logo" href="index.html">✚ HILLIN HOSPITAL</a><p>Compassionate healthcare. A healthier tomorrow.</p><div class="footer-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a></div><small>© <span id="year"></span> Hillin Hospital. All rights reserved.</small></footer>
+<footer class="footer"><a class="logo footer-logo" href="index.html">✚ HILLIN HOSPITAL</a><p>Compassionate healthcare. A healthier tomorrow.</p><div class="footer-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Departments</a></div><small>© <span id="year"></span> Hillin Hospital. All rights reserved.</small></footer>
 </body>
 </html>
