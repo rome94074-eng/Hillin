@@ -3,67 +3,42 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contact Hillin Hospital</title>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102e2d">
+<title>Contact Us | Hillin Hospital</title>
 <link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
 </head>
 <body>
 <header class="header">
-<a class="logo" href="index.html"><span class="logo-icon">H</span> Hillin <small>HOSPITAL</small></a>
-<button class="menu-toggle" aria-label="Toggle menu">☰</button>
-<nav class="nav">
-<a href="index.html">Home</a>
-<a href="about.html">About</a>
-<a href="services.html">Services</a>
-<a class="active" href="contact.html">Contact</a>
-<a class="nav-button" href="#appointment">Book a visit ↗</a>
-</nav>
+<a class="logo" href="index.html"><span class="logo-icon">✚</span><span>HILLIN <small>HOSPITAL</small></span></a>
+<button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+<nav class="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a class="active" href="contact.html">Contact</a><a class="nav-cta" href="contact.html">Get in touch ↗</a></nav>
 </header>
-
 <main>
 <section class="page-hero">
-<div class="eyebrow">04 / CONTACT</div>
-<h1>Let's make care<br><em>easier to reach.</em></h1>
-<p>Questions, appointment enquiries or directions — we're ready to help you find the right next step.</p>
+<div class="page-hero-image" style="background-image:url('https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1800&q=85')"></div>
+<div class="page-hero-content"><span class="eyebrow light">WE WOULD LOVE TO HEAR FROM YOU</span><h1>Let's start a <em>conversation.</em></h1><p>Reach out to our team for enquiries and general information.</p></div>
 </section>
-
 <section class="section contact-layout">
-<div>
-<div class="eyebrow">SAY HELLO</div>
-<h2>We're listening.</h2>
-<p class="large">Reach out to the Hillin team using the contact details confirmed by the hospital.</p>
-<div class="contact-detail"><small>PHONE</small><strong>+254 XXX XXX XXX</strong></div>
-<div class="contact-detail"><small>EMAIL</small><strong>hello@hillinhospital.example</strong></div>
-<div class="contact-detail"><small>LOCATION</small><strong>Add verified hospital address</strong></div>
-<div class="contact-detail"><small>EMERGENCY</small><strong>For emergencies, contact local emergency services or visit the nearest emergency department.</strong></div>
+<div class="contact-copy reveal">
+<span class="eyebrow">GET IN TOUCH</span><h2>We're here to <em>listen.</em></h2>
+<p>Have a question or need more information about our services? Send us a message.</p>
+<div class="contact-detail"><span>01</span><div><strong>Hospital address</strong><p>Insert verified Hillin Hospital address</p></div></div>
+<div class="contact-detail"><span>02</span><div><strong>Telephone</strong><p>Insert official hospital phone number</p></div></div>
+<div class="contact-detail"><span>03</span><div><strong>Email</strong><p>Insert official hospital email</p></div></div>
 </div>
-
-<form class="contact-form" id="appointment">
-<div class="eyebrow">SEND AN ENQUIRY</div>
-<h3>How can we help?</h3>
-<label>Your name<input required name="name" placeholder="Full name"></label>
-<label>Email address<input required type="email" name="email" placeholder="you@example.com"></label>
-<label>What do you need help with?
-<select name="topic">
-<option>General enquiry</option>
-<option>Appointment enquiry</option>
-<option>Services information</option>
-<option>Other</option>
-</select></label>
-<label>Message<textarea required name="message" rows="4" placeholder="Tell us about your enquiry"></textarea></label>
-<button class="button dark" type="submit">Prepare enquiry ↗</button>
-<p class="form-note">Demo form. It opens your email app and does not store medical information.</p>
-<p class="form-feedback" aria-live="polite"></p>
+<form class="contact-form reveal" id="contactForm">
+<h3>Send us a message.</h3>
+<label for="name">Full name</label><input id="name" name="name" type="text" placeholder="Your name" required>
+<label for="email">Email address</label><input id="email" name="email" type="email" placeholder="Your email" required>
+<label for="subject">Subject</label><input id="subject" name="subject" type="text" placeholder="How can we help?" required>
+<label for="message">Your message</label><textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+<button class="btn btn-dark" type="submit">Prepare message ↗</button>
+<p class="form-note" id="formNote">This form prepares an email; it does not submit medical or patient information.</p>
 </form>
 </section>
 </main>
-
-<footer class="footer">
-<a class="logo" href="index.html"><span class="logo-icon">H</span> Hillin <small>HOSPITAL</small></a>
-<p>Care with clarity. Compassion in every detail.</p>
-<div class="footer-bottom"><span>© 2026 Hillin Hospital</span><span>Home · About · Services · Contact</span></div>
-</footer>
-<script type="module" src="main.js"></script>
+<footer class="footer"><a class="logo footer-logo" href="index.html">✚ HILLIN HOSPITAL</a><p>Compassionate healthcare. A healthier tomorrow.</p><div class="footer-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a></div><small>© <span id="year"></span> Hillin Hospital. All rights reserved.</small></footer>
 </body>
 </html>
